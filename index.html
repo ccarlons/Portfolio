@@ -142,6 +142,7 @@
   }
   footer { text-align: center; padding: 32px; color: var(--muted); font-size: 14px; }
 
+  /* Hover solo su dispositivi con mouse */
   @media (hover: hover) {
     .logo:hover { transform: rotate(-8deg) scale(1.06); }
     nav a:hover, #tema:hover { background: var(--text); color: var(--bg); transform: translateY(-2px); }
@@ -257,7 +258,7 @@
   </section>
 </main>
 
-<footer>© 2026 Carla Quartieri</footer>
+<footer data-i18n="footer">Fatto con passione e tanto Photoshop</footer>
 
 <script>
   const root = document.documentElement;
@@ -280,6 +281,7 @@
       chisono_testo: "Mi chiamo Carla. Ho imparato a usare Photoshop da piccola e da qualche anno ho riscoperto questa passione. Per migliorare le mie abilità, faccio poster e grafiche per passione, e il mio obiettivo è usare ciò che imparo per creare un sito web tutto mio.",
       contatti_titolo: "Contatti",
       contatti_testo: "Per commissioni, collaborazioni o per dire ciao.",
+      footer: "Fatto con passione e tanto Photoshop",
       t_alicia: "Alicia Dipinta",
       t_supergirl: "La Donna del Domani",
       t_ymir: "Ymir e la libertà",
@@ -295,8 +297,9 @@
       chisono_testo: "My name is Carla. I learned Photoshop as a kid, and a few years ago I rediscovered this passion. To improve my skills, I make posters and graphics for fun, and my goal is to use what I learn to build a website of my own.",
       contatti_titolo: "Contact",
       contatti_testo: "For commissions, collaborations, or just to say hi.",
+      footer: "Made with passion and a lot of Photoshop",
       t_alicia: "Painted Alicia",
-      t_supergirl: "The Woman of Tomorrow",
+      t_supergirl: "Woman of Tomorrow",
       t_ymir: "Ymir and Freedom",
       t_persona: "The Phantom Thieves"
     }
